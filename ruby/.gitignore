@@ -1,0 +1,5 @@
+voice/
+.voice_cache/
+node_modules
+voice.tgz.enc
+__pycache__/

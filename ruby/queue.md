@@ -1,0 +1,9 @@
+# Ruby video queue
+
+Post in this order. When the list runs out, pick the next unused hook from hooks.md (mix ADHD, dyslexia, other, school, with no two of the same topic in a row). When hooks.md runs out, ask research for new facts and marketing for new hooks.
+
+| Date | Hook ID | Series | Status |
+|---|---|---|---|
+| 2026-12-07 | A8 hyperfocus | Spicy Brain Fact | scheduled |
+| next | D2 spelling is not cleverness | Myth Melter | to do |
+| next | S2 parents can ask for an EHC needs assessment | School Survival | to do |

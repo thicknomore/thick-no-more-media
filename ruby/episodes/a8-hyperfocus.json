@@ -1,0 +1,10 @@
+{"hook":"He plays that game for hours, so it can't be ADHD?","series":"Spicy Brain Fact","source":"Royal College of Psychiatrists (ADHD in adults)",
+ "lines":[
+  {"say":"He plays that game for hours. So it can't be ADHD, right?","show":"Plays for hours. So it can't be ADHD?","expr":"thinking","pose":"wave"},
+  {"say":"Not so fast!","show":"Not so fast!","expr":"cheeky","pose":"hips"},
+  {"say":"Some people with ADHD can hyperfocus on things they really love.","show":"Some people with ADHD can hyperfocus on things they love.","expr":"happy","pose":"point"},
+  {"say":"So hours on a game doesn't rule ADHD out.","show":"Hours on a game doesn't rule it out.","expr":"surprised","pose":"wave"},
+  {"say":"And not everyone with ADHD does it, so it's not a test either.","show":"Not everyone does it. It's not a test either.","expr":"concerned","pose":"wave"},
+  {"clip":"clip-talk-to-school-gp.wav","show":"Worried? Talk to the school or your GP.","expr":"concerned","pose":"wave"},
+  {"clip":"clip-ruby-from-tnm.wav","show":"Ruby from Thick No More. The Neurospicy Podcast.","expr":"happy","pose":"hips"}
+ ]}
