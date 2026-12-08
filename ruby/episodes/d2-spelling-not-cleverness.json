@@ -1,0 +1,49 @@
+{
+ "hook": "Dyslexic child? Dyslexia doesn't affect how clever they are.",
+ "series": "Myth Melter",
+ "source": "NHS and British Dyslexia Association",
+ "lines": [
+  {
+   "say": "Dyslexic child? Dyslexia doesn't affect how clever they are.",
+   "show": "Dyslexic child? Dyslexia doesn't affect how clever they are.",
+   "expr": "thinking",
+   "pose": "wave"
+  },
+  {
+   "say": "Let's melt a big dyslexia myth!",
+   "show": "Let's melt a big dyslexia myth!",
+   "expr": "cheeky",
+   "pose": "hips"
+  },
+  {
+   "say": "The NHS says dyslexia does not affect intelligence.",
+   "show": "NHS: dyslexia does not affect intelligence.",
+   "expr": "happy",
+   "pose": "point"
+  },
+  {
+   "say": "And the British Dyslexia Association says it's not linked to intellectual ability.",
+   "show": "BDA: it's not linked to intellectual ability.",
+   "expr": "surprised",
+   "pose": "wave"
+  },
+  {
+   "say": "So with dyslexia, spelling can be really hard, and your child can still be really bright.",
+   "show": "Dyslexia: spelling can be hard. Your child can still be bright.",
+   "expr": "happy",
+   "pose": "wave"
+  },
+  {
+   "clip": "clip-talk-to-school-gp.wav",
+   "show": "Worried? Talk to the school SENCO or your GP.",
+   "expr": "concerned",
+   "pose": "wave"
+  },
+  {
+   "clip": "clip-ruby-from-tnm.wav",
+   "show": "Ruby from Thick No More. The Neurospicy Podcast.",
+   "expr": "happy",
+   "pose": "hips"
+  }
+ ]
+}
