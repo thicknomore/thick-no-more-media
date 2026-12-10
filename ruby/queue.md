@@ -6,4 +6,4 @@ Post in this order. When the list runs out, pick the next unused hook from hooks
 |---|---|---|---|
 | 2026-12-07 | A8 hyperfocus | Spicy Brain Fact | done |
 | 2026-12-08 | D2 spelling is not cleverness | Myth Melter | done |
-| next | S2 parents can ask for an EHC needs assessment | School Survival | to do |
+| 2026-12-10 | S2 parents can ask for an EHC needs assessment | School Survival | done |

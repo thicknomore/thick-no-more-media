@@ -1,0 +1,43 @@
+{
+ "hook": "You don't need the school's permission for this.",
+ "series": "School Survival",
+ "source": "GOV.UK (England)",
+ "lines": [
+  {
+   "say": "You don't need the school's permission for this.",
+   "show": "You don't need the school's permission for this.",
+   "expr": "thinking",
+   "pose": "wave"
+  },
+  {
+   "say": "In England, you can ask your council for an EHC needs assessment yourself.",
+   "show": "England: you can ask the council for an EHC needs assessment.",
+   "expr": "cheeky",
+   "pose": "point"
+  },
+  {
+   "say": "That's the first step towards a possible education, health and care plan.",
+   "show": "It's the first step to a possible EHC plan.",
+   "expr": "happy",
+   "pose": "wave"
+  },
+  {
+   "say": "GOV.UK says parents, teachers and doctors can all ask.",
+   "show": "GOV.UK: parents, teachers and doctors can all ask.",
+   "expr": "surprised",
+   "pose": "hips"
+  },
+  {
+   "say": "Your local council's website can show you how. Search Local Offer.",
+   "show": "Your council's website can show you how. Search 'Local Offer'.",
+   "expr": "happy",
+   "pose": "point"
+  },
+  {
+   "clip": "clip-ruby-from-tnm.wav",
+   "show": "Ruby from Thick No More. The Neurospicy Podcast.",
+   "expr": "happy",
+   "pose": "hips"
+  }
+ ]
+}
