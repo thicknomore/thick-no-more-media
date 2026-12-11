@@ -1,0 +1,10 @@
+{"hook":"Not bouncing off the walls? It can still be ADHD.","series":"Myth Melter","source":"ADHD UK, NHS",
+ "lines":[
+  {"say":"Not bouncing off the walls? It can still be ADHD.","show":"Not bouncing off the walls? It can still be ADHD.","expr":"thinking","pose":"wave"},
+  {"say":"Lots of people think ADHD always means hyper.","show":"Lots of people think ADHD always means hyper.","expr":"cheeky","pose":"hips"},
+  {"say":"ADHD UK says that's not the case.","show":"ADHD UK: \"This is not the case.\"","expr":"surprised","pose":"point"},
+  {"say":"Some children with ADHD mostly show signs of inattention, like being easily distracted.","show":"Some mostly show inattention, like being easily distracted.","expr":"concerned","pose":"wave"},
+  {"say":"And these signs can be harder to spot.","show":"Inattentive signs can be harder to spot.","expr":"happy","pose":"point"},
+  {"clip":"clip-talk-to-school-gp.wav","show":"Worried? Talk to the school or your GP.","expr":"concerned","pose":"wave"},
+  {"clip":"clip-ruby-from-tnm.wav","show":"Ruby from Thick No More. The Neurospicy Podcast.","expr":"happy","pose":"hips"}
+ ]}
