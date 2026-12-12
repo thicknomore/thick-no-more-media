@@ -1,0 +1,9 @@
+{"hook": "Waiting for reversed letters to spot dyslexia? Don't.", "series": "Myth Melter", "source": "Durham University, Annals of Dyslexia, 2024", 
+ "lines":[
+  {"say": "Waiting for reversed letters to spot dyslexia? Don't.", "show": "Waiting for reversed letters to spot dyslexia? Don't.", "expr": "thinking", "pose": "wave"},
+  {"say": "Even many dyslexia experts believe reading letters backwards is a sign.", "show": "Even many experts believe reversed letters are a sign of dyslexia.", "expr": "cheeky", "pose": "hips"},
+  {"say": "A Durham University study surveyed two hundred and seventy five U-K dyslexia professionals.", "show": "Durham University surveyed 275 UK dyslexia professionals.", "expr": "surprised", "pose": "point"},
+  {"say": "Sixty one percent believed reading letters in reverse order is a sign.", "show": "61% believed reading letters in reverse order is a sign.", "expr": "surprised", "pose": "wave"},
+  {"say": "But the study calls it an unproven sign. So don't rely on it.", "show": "The study calls it an unproven sign. So don't rely on it.", "expr": "happy", "pose": "point"},
+  {"clip": "clip-talk-to-school-gp.wav", "show": "Worried? Talk to the school SENCO or your GP.", "expr": "concerned", "pose": "wave"},
+  {"clip": "clip-ruby-from-tnm.wav", "show": "Ruby from Thick No More. The Neurospicy Podcast.", "expr": "happy", "pose": "hips"}]}
