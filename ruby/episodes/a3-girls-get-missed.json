@@ -1,0 +1,10 @@
+{"hook":"Why is ADHD spotted less often in girls?","series":"Spicy Brain Fact","source":"NHS",
+ "lines":[
+  {"say":"Why is ADHD spotted less often in girls?","show":"Why is ADHD spotted less often in girls?","expr":"thinking","pose":"wave"},
+  {"say":"The NHS says girls with ADHD more often have inattentive signs.","show":"NHS: girls with ADHD more often have inattentive signs.","expr":"cheeky","pose":"point"},
+  {"say":"Like being easily distracted. And these signs can be harder to spot.","show":"Easily distracted. These signs can be harder to spot.","expr":"concerned","pose":"hips"},
+  {"say":"So a girl can be struggling, and it can be missed.","show":"A girl can be struggling, and it can be missed.","expr":"concerned","pose":"wave"},
+  {"say":"That may be why ADHD is thought to be spotted less often in girls.","show":"That may be why it's thought to be spotted less often in girls.","expr":"surprised","pose":"point"},
+  {"clip":"clip-talk-to-school-gp.wav","show":"Worried? Talk to the school or your GP.","expr":"concerned","pose":"wave"},
+  {"clip":"clip-ruby-from-tnm.wav","show":"Ruby from Thick No More. The Neurospicy Podcast.","expr":"happy","pose":"hips"}
+ ]}

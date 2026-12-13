@@ -30,7 +30,7 @@ Source: ADHD UK, "About ADHD", https://adhduk.co.uk/about-adhd/ (first published
 Confidence: High.
 
 **A3. Girls get missed.**
-Fact: The NHS says ADHD is thought to be spotted less often in girls than boys. Girls more often have the inattentive signs, and these can be harder to see.
+Fact: The NHS says ADHD "is thought to be recognised less often in girls than boys. This may be because girls with ADHD more commonly have inattentive symptoms and these can be harder to recognise." (Re-checked 13 Dec 2026.)
 Why parents care: A quiet, "dreamy" girl may be struggling and nobody can tell.
 Source: NHS, https://www.nhs.uk/conditions/adhd-children-teenagers/ (last reviewed 19 March 2025)
 Confidence: High.
@@ -39,7 +39,7 @@ Confidence: High.
 Fact: NICE, the body that writes health guidance for England, says ADHD "is sometimes missed in girls and women."
 Why parents care: This isn't just a social media idea. The official guidance says it.
 Source: NICE NG87, "ADHD: the care you should expect" (information for the public), https://www.nice.org.uk/guidance/ng87/informationforpublic (accessed 2026-12-06; the page shows no date)
-Confidence: High.
+Confidence: Unverified (13 Dec 2026 re-check could not open the page; re-check the exact quote before using).
 
 **A5. ADHD runs in families.**
 Fact: A big review of twin studies found that, on average, about 74% of the differences in ADHD between people are down to genes. The review also says brothers and sisters of a child with ADHD were found to be nine times more likely to have it.
