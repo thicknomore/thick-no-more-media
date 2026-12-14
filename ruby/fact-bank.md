@@ -138,7 +138,7 @@ Confidence: High.
 **D4. It's not just reading.**
 Fact: The NHS says dyslexia can also affect understanding, memory, numbers, planning and organising.
 Why parents care: A child who keeps forgetting their PE kit may not be "careless".
-Source: NHS, https://www.nhs.uk/conditions/dyslexia/ (last reviewed 11 March 2026)
+Source: NHS, https://www.nhs.uk/conditions/dyslexia-in-children/ (last reviewed 11 March 2026; re-checked 14 Dec 2026)
 Confidence: High.
 
 **D5. Early clue: talking later.**

@@ -1,0 +1,10 @@
+{"hook":"Forgot their PE kit again? It might not be carelessness.","series":"Spicy Brain Fact","source":"NHS",
+ "lines":[
+  {"say":"Forgot their PE kit again? It might not be carelessness.","show":"Forgot their PE kit again? It might not be carelessness.","expr":"thinking","pose":"wave"},
+  {"say":"Dyslexia isn't just about reading and spelling.","show":"Dyslexia isn't just about reading and spelling.","expr":"cheeky","pose":"point"},
+  {"say":"The NHS says it can also affect memory, and planning and organising.","show":"NHS: it can also affect memory, planning and organising.","expr":"surprised","pose":"hips"},
+  {"say":"For some children, it can affect working with numbers too.","show":"For some children, it can affect numbers too.","expr":"concerned","pose":"wave"},
+  {"say":"So that forgotten kit isn't always about not trying.","show":"That forgotten kit isn't always about not trying.","expr":"happy","pose":"point"},
+  {"clip":"clip-talk-to-school-gp.wav","show":"Worried? Start with the school's SENCO. Your GP can check for other causes.","expr":"concerned","pose":"wave"},
+  {"clip":"clip-ruby-from-tnm.wav","show":"Ruby from Thick No More. The Neurospicy Podcast.","expr":"happy","pose":"hips"}
+ ]}
